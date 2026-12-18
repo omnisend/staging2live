@@ -24,10 +24,17 @@ Website: https://staging2live.com
 
 - **Hosting Providers**: Companies offering WordPress hosting solutions who are looking for tools to help streamline the staging process for their customers.
 
+## Repository Structure
+
+- `staging2live.php`: Plugin header, constants, and bootstrap
+- `includes/`: Core classes for admin UI, settings, database/file comparison, URL replacement, synchronization, and staging deletion
+- `assets/`: Admin CSS/JS (`admin.css`, `admin.js`, `admin.min.js`) and staging templates (`robots.txt`, `staging-htaccess`)
+- `languages/`: Translation files
+
 ## Installation
 
 1. Clone this repo or download the latest plugin version from [here](https://github.com/omnisend/staging2live/archive/refs/heads/main.zip).
-2. Upload the downloaded plugin using the Wordpress dashboard `Plugins` menu or extract in to the `staging2live` folder to your `/wp-content/plugins/` directory.
+2. Upload the downloaded plugin using the WordPress dashboard `Plugins` menu or extract into the `staging2live` folder in your `/wp-content/plugins/` directory.
 3. Activate the plugin through the 'Plugins' menu in the WordPress dashboard.
 4. Once activated, the tool will appear under the "Staging2Live" menu in the WordPress Admin dashboard.
 
